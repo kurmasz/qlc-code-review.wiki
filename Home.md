@@ -5,4 +5,6 @@
 * When leaving comments in an .ipynb file, I think the line numbers are relative to the block, not the entire file.
   Is there a way to include the block number in addition to the line number?
 
+* Go to View -> Open View -> Comment Explorer.  When you do this and select a comment, the "raw" view of the .ipynb file opens. Is there a way to change this behavior?
+
 * How easy would it be to add additional fields? (I'm not sure whether that is necessary, I'm just curious what your first impression is.)
