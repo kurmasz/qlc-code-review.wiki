@@ -4,3 +4,5 @@
 
 * When leaving comments in an .ipynb file, I think the line numbers are relative to the block, not the entire file.
   Is there a way to include the block number in addition to the line number?
+
+* How easy would it be to add additional fields? (I'm not sure whether that is necessary, I'm just curious what your first impression is.)
