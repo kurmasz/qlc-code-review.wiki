@@ -1,3 +1,8 @@
+7 December
+
+* Something (a commit hook, perhaps) is automatically formatting the handlebars template. We need to turn that off.
+
+==========
 * How difficult would it be to load the categories from a project-specific file?
   * It could be a regular stand-alone file (e.g., `qlc-categories.json`)
   * Or does it make more sense to get the categories from a vscode project file?
