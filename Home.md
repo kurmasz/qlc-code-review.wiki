@@ -1,3 +1,18 @@
+
+15 January
+  Priorities for the Week
+  1. Turn off handlebars formatting in Husky commit hook
+    * Are there any other commit hooks you suggest turning off?
+  2. Adjust handlebars template so there are newlines and blank lines where necessary. (approx 5 hours for 1 and 2)
+  3. Continue to push on allowing lines to be inserted (10 hours max)
+  4. Explore AI ideas (approx. 5 hours)
+
+* 
+
+
+
+
+
 7 December
 
 * Something (a commit hook, perhaps) is automatically formatting the handlebars template. We need to turn that off.
