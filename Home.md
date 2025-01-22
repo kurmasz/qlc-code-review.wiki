@@ -1,3 +1,10 @@
+22 January
+  Tasks
+  1. Adjust handlebars template so there are newlines and blank lines where necessary. (By Friday if possible).
+  2. Make caching local instead of global. (Local only is fine for now.)
+  3. Explore AI (as time allows)
+
+*** 
 
 15 January
   Priorities for the Week
