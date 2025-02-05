@@ -1,3 +1,13 @@
+5 February
+  Tasks
+  1. Add a "working" indicator when waiting for a response from ChatGPT.
+  2. If code is highlighted, send highlighted code to the LLM.
+  3. Add option to mark LLM responses as "good" (something to be kept for use in quizzes)
+  4. Add option to mark LLM response as "training".  Training responses should be sent with subsequent LLM queries to help show the LLM what types of questions to generate.
+
+
+***
+
 22 January
   Tasks
   1. Adjust handlebars template so there are newlines and blank lines where necessary. (By Friday if possible).
