@@ -1,3 +1,13 @@
+12 February 
+
+   Tasks
+   1. Use the first component of the file path as a default "title"
+   2. Work on a separate script/process that will generate the same question for each student, but using
+      the student's own code as a reference.  (Pass samples to ChatGPT, then ask it to write the same question
+      using that student's code.)
+
+***
+
 5 February
   Tasks
   1. Add a "working" indicator when waiting for a response from ChatGPT.
